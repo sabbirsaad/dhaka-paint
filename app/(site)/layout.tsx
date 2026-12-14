@@ -3,7 +3,7 @@ import "./site.css";
 import type { Metadata } from "next";
 import { getFavicon, getPlain } from "@/lib/db";
 
-const DEFAULT_TITLE = "Mr. Color | Painting your vision with precision";
+const DEFAULT_TITLE = "Dhaka Paint | Painting your vision with precision";
 const DEFAULT_DESCRIPTION = "Bangladesh's most trusted professional painting, waterproofing and surface makeover platform.";
 
 // Tab title and search description come from Admin → Content → Brand, so they can be changed without code.

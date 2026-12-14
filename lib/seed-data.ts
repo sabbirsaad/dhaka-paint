@@ -29,7 +29,7 @@ export const seedContent: (Omit<ContentRow, "sort"> & { sort?: number })[] = [
   { key: "hero_badge", group: "Hero", label: "Hero badge", type: "text", bn: "বাংলাদেশের সবচেয়ে নির্ভরযোগ্য পেশাদার পেইন্টিং প্ল্যাটফর্ম", en: "Bangladesh's Most Trusted Painting Platform" },
   { key: "hero_title_part1", group: "Hero", label: "Hero title (part 1)", type: "text", bn: "আপনার স্বপ্নকে নির্ভুলভাবে ", en: "Painting Your Vision With " },
   { key: "hero_title_highlight", group: "Hero", label: "Hero title (highlight)", type: "text", bn: "রঙিন করার বিশ্বস্ত সঙ্গী", en: "Precision & Perfection" },
-  { key: "hero_subtitle", group: "Hero", label: "Hero subtitle", type: "textarea", bn: "Mr. Color নিয়ে এসেছে সেরা অনলাইন পেইন্টিং সেবা! বাজেটের মধ্যে নিখুঁত ফিনিশিং, ২ বছরের অফিসিয়াল ওয়ারেন্টি ও সম্পূর্ণ ঝামেলামুক্ত অভিজ্ঞতা।", en: "Mr. Color brings you Bangladesh's finest online painting experience. Planned meticulously within your budget, executed by certified masters with 2 Years Written Warranty." },
+  { key: "hero_subtitle", group: "Hero", label: "Hero subtitle", type: "textarea", bn: "Dhaka Paint নিয়ে এসেছে সেরা অনলাইন পেইন্টিং সেবা! বাজেটের মধ্যে নিখুঁত ফিনিশিং, ২ বছরের অফিসিয়াল ওয়ারেন্টি ও সম্পূর্ণ ঝামেলামুক্ত অভিজ্ঞতা।", en: "Dhaka Paint brings you Bangladesh's finest online painting experience. Planned meticulously within your budget, executed by certified masters with 2 Years Written Warranty." },
   { key: "hero_btn_book", group: "Hero", label: "Hero book button", type: "text", bn: "ফ্রি সাইট ভিজিট বুক করুন", en: "Schedule Free Site Visit" },
   { key: "hero_btn_calc", group: "Hero", label: "Hero calculator button", type: "text", bn: "পেইন্ট খরচ হিসাব করুন", en: "Calculate Paint Cost" },
   { key: "hero_stat_homes", group: "Hero", label: "Hero stat: happy homes", type: "text", bn: "১,২৫০+ সন্তুষ্ট গ্রাহক", en: "1,250+ Happy Homes" },
@@ -56,15 +56,15 @@ export const seedContent: (Omit<ContentRow, "sort"> & { sort?: number })[] = [
   { key: "calc_btn_book", group: "Calculator", label: "Calculator book button", type: "text", bn: "এই বাজেটে ফ্রি সাইট ভিজিট বুক করুন", en: "Book Free Site Visit for This Estimate" },
   { key: "srv_tag", group: "Services", label: "Services tag", type: "text", bn: "আমাদের প্রধান সেবাসমূহ", en: "Our Core Expertise" },
   { key: "srv_title", group: "Services", label: "Services title", type: "text", bn: "আপনার ভবনের সম্পূর্ণ সৌন্দর্য ও দীর্ঘস্থায়ী সুরক্ষা", en: "Complete Property Beautification & Protection" },
-  { key: "srv_subtitle", group: "Services", label: "Services subtitle", type: "textarea", bn: "একটি রুমের রিফ্রেশ থেকে শুরু করে বহুতল ভবনের এক্সটেরিয়র ওয়াটারপ্রুফিং — মিস্টার কালার দিচ্ছে সেরা সেবা।", en: "From single-room refresh to complete high-rise exterior weatherproofing, Mr. Color provides end-to-end perfection." },
+  { key: "srv_subtitle", group: "Services", label: "Services subtitle", type: "textarea", bn: "একটি রুমের রিফ্রেশ থেকে শুরু করে বহুতল ভবনের এক্সটেরিয়র ওয়াটারপ্রুফিং — Dhaka Paint দিচ্ছে সেরা সেবা।", en: "From single-room refresh to complete high-rise exterior weatherproofing, Dhaka Paint provides end-to-end perfection." },
   { key: "srv_btn_quote", group: "Services", label: "Service card button", type: "text", bn: "কোটেশন নিন", en: "Request Quote" },
   { key: "proc_tag", group: "Process", label: "Process tag", type: "text", bn: "ঝামেলাহীন কাজের পদ্ধতি", en: "Hassle-Free Experience" },
   { key: "proc_title", group: "Process", label: "Process title", type: "text", bn: "আমাদের ৪টি সহজ কার্যপ্রণালী", en: "Our 4-Step Effortless Process" },
   { key: "proc_subtitle", group: "Process", label: "Process subtitle", type: "textarea", bn: "আপনি নিশ্চিন্তে থাকুন, আমাদের সার্টিফাইড পেইন্টার ও সুপারভাইজার দল আপনার স্থানের রূপান্তর ঘটাবে।", en: "You sit back and relax while our certified supervisors and painters transform your spaces." },
-  { key: "why_tag", group: "Why Us", label: "Why Us tag", type: "text", bn: "কেন মিস্টার কালার", en: "Why Mr. Color" },
+  { key: "why_tag", group: "Why Us", label: "Why Us tag", type: "text", bn: "কেন Dhaka Paint", en: "Why Dhaka Paint" },
   { key: "why_title", group: "Why Us", label: "Why Us title", type: "text", bn: "আমাদের বিশেষত্ব ও সুবিধা", en: "What Makes Us The #1 Painting Choice" },
   { key: "why_subtitle", group: "Why Us", label: "Why Us subtitle", type: "textarea", bn: "আমরা প্রতিটি বাড়ি ও অফিসকে সর্বোচ্চ যত্ন ও দায়িত্বশীলতার সাথে সাজিয়ে তুলি।", en: "We treat your home with the utmost care, transparency, and architectural precision." },
-  { key: "vis_tag", group: "Color Studio", label: "Color studio tag", type: "text", bn: "মিস্টার কালার স্টুডিও", en: "Mr. Color Studio" },
+  { key: "vis_tag", group: "Color Studio", label: "Color studio tag", type: "text", bn: "Dhaka Paint স্টুডিও", en: "Dhaka Paint Studio" },
   { key: "vis_title", group: "Color Studio", label: "Color studio title", type: "text", bn: "জনপ্রিয় আধুনিক ওয়াল কালার প্যালেট", en: "Explore Trending Bangladeshi Color Palettes" },
   { key: "vis_subtitle", group: "Color Studio", label: "Color studio subtitle", type: "textarea", bn: "নিচের রঙগুলোতে ক্লিক করে দেখুন লিভিং রুমের অ্যাকসেন্ট ওয়ালে কীভাবে আলো ছড়ায়।", en: "Click below to visualize how these trending shades reflect across modern living room accent walls." },
   { key: "vis_wall_label", group: "Color Studio", label: "Accent wall label", type: "text", bn: "ইন্টারেক্টিভ অ্যাকসেন্ট ওয়াল প্রিভিউ", en: "Interactive Accent Wall Preview" },
@@ -72,12 +72,12 @@ export const seedContent: (Omit<ContentRow, "sort"> & { sort?: number })[] = [
   { key: "vis_side_desc", group: "Color Studio", label: "Color studio side text", type: "textarea", bn: "বার্জার ও এশিয়ান পেইন্টসের সেরা কালার শেডগুলো থেকে পছন্দ করুন। আমাদের এক্সপার্ট আপনার বাসায় ফ্রি স্যাম্পল প্যাচ টেস্ট করিয়ে দিবেন!", en: "Select from our hand-picked Berger & Asian Paints Bangladesh popular shades. Our color experts will bring sample patches directly to your doorstep!" },
   { key: "vis_btn_sample", group: "Color Studio", label: "Shade card button", type: "text", bn: "ফ্রি কালার শেড কার্ড অর্ডার করুন", en: "Order Free Color Shade Card" },
   { key: "gal_tag", group: "Gallery", label: "Gallery tag", type: "text", bn: "আমাদের সাম্প্রতিক কাজ", en: "Our Portfolio" },
-  { key: "gal_title", group: "Gallery", label: "Gallery title", type: "text", bn: "মিস্টার কালার কর্তৃক সম্পন্ন প্রকল্পসমূহ", en: "Recent Projects Transformed By Mr. Color" },
+  { key: "gal_title", group: "Gallery", label: "Gallery title", type: "text", bn: "Dhaka Paint কর্তৃক সম্পন্ন প্রকল্পসমূহ", en: "Recent Projects Transformed By Dhaka Paint" },
   { key: "gal_subtitle", group: "Gallery", label: "Gallery subtitle", type: "textarea", bn: "ঢাকা ও আশেপাশের এলাকায় সম্পন্ন হওয়া কিছু নির্বাচিত প্রিমিয়াম কাজ দেখে নিন।", en: "Take a look at some of our recently delivered residential apartments, luxury villas, and commercial spaces across Dhaka." },
   { key: "part_title", group: "Partners", label: "Partners heading", type: "text", bn: "অনুমোদিত পেইন্ট পার্টনার ব্র্যান্ডসমূহ:", en: "Authorized Paint Brand Partners:" },
   { key: "test_tag", group: "Testimonials", label: "Testimonials tag", type: "text", bn: "গ্রাহকদের মতামত", en: "Client Testimonials" },
   { key: "test_title", group: "Testimonials", label: "Testimonials title", type: "text", bn: "১,২৫০+ সন্তুষ্ট পরিবারের বিশ্বাস", en: "Loved By 1,200+ Homeowners & Architects" },
-  { key: "test_subtitle", group: "Testimonials", label: "Testimonials subtitle", type: "textarea", bn: "মিস্টার কালারের সেবায় গ্রাহকরা কতটা সন্তুষ্ট তা জেনে নিন তাদের নিজ ভাষায়।", en: "Read genuine feedback from clients who trusted Mr. Color with their valuable properties." },
+  { key: "test_subtitle", group: "Testimonials", label: "Testimonials subtitle", type: "textarea", bn: "Dhaka Paint-এর সেবায় গ্রাহকরা কতটা সন্তুষ্ট তা জেনে নিন তাদের নিজ ভাষায়।", en: "Read genuine feedback from clients who trusted Dhaka Paint with their valuable properties." },
   { key: "faq_tag", group: "FAQ", label: "FAQ tag", type: "text", bn: "সাধারণ জিজ্ঞাসা", en: "Got Questions?" },
   { key: "faq_title", group: "FAQ", label: "FAQ title", type: "text", bn: "সচরাচর জিজ্ঞাসিত প্রশ্নাবলী", en: "Frequently Asked Questions" },
   { key: "faq_subtitle", group: "FAQ", label: "FAQ subtitle", type: "textarea", bn: "আমাদের পেইন্টিং সেবা, মূল্য নির্ধারণ এবং ওয়ারেন্টি সম্পর্কে বিস্তারিত জানুন।", en: "Everything you need to know about our painting procedures, pricing, and warranty." },
@@ -85,18 +85,18 @@ export const seedContent: (Omit<ContentRow, "sort"> & { sort?: number })[] = [
   { key: "cta_subtitle", group: "Call To Action", label: "CTA subtitle", type: "textarea", bn: "আজই ফ্রি সাইট ভিজিটের জন্য আবেদন করুন। আমাদের অভিজ্ঞ সুপারভাইজার আপনার ঠিকানায় উপস্থিত হয়ে সঠিক পরিমাপ ও বাজেট বুঝিয়ে দিবেন।", en: "Book a free inspection today. Our expert supervisor will visit your location with laser measurement tools and shade cards." },
   { key: "cta_btn_book", group: "Call To Action", label: "CTA book button", type: "text", bn: "ফ্রি সাইট পরিদর্শনের আবেদন করুন", en: "Book Free Site Inspection" },
   { key: "cta_btn_call", group: "Call To Action", label: "CTA call button", type: "text", bn: "হেল্পলাইনে কল করুন: +৮৮০ ১৬২০-৫৬৫৮০১", en: "Call Helpline: +880 1620-565801" },
-  { key: "footer_desc", group: "Footer", label: "Footer description", type: "textarea", bn: "Mr. Color হলো বাংলাদেশের আধুনিক প্রযুক্তি-নির্ভর পেইন্টিং, ওয়াটারপ্রুফিং ও সারফেস মেকওভার কোম্পানি। সার্টিফায়েড কারিগর ও লিখিত ওয়ারেন্টিসহ আমরা প্রদান করি সর্বোচ্চ মানের ফিনিশ।", en: "Mr. Color is Bangladesh's premier technology-driven painting, waterproofing, and surface makeover company. We deliver perfection with certified masters and written warranty." },
+  { key: "footer_desc", group: "Footer", label: "Footer description", type: "textarea", bn: "Dhaka Paint হলো বাংলাদেশের আধুনিক প্রযুক্তি-নির্ভর পেইন্টিং, ওয়াটারপ্রুফিং ও সারফেস মেকওভার কোম্পানি। সার্টিফায়েড কারিগর ও লিখিত ওয়ারেন্টিসহ আমরা প্রদান করি সর্বোচ্চ মানের ফিনিশ।", en: "Dhaka Paint is Bangladesh's premier technology-driven painting, waterproofing, and surface makeover company. We deliver perfection with certified masters and written warranty." },
   { key: "footer_quick_links", group: "Footer", label: "Footer: quick links heading", type: "text", bn: "দ্রুত লিঙ্কসমূহ", en: "Quick Links" },
   { key: "footer_services_list", group: "Footer", label: "Footer: services heading", type: "text", bn: "আমাদের সেবাসমূহ", en: "Our Services" },
   { key: "footer_contact_title", group: "Footer", label: "Footer: contact heading", type: "text", bn: "যোগাযোগের ঠিকানা", en: "Contact Us" },
   { key: "footer_office_addr", group: "Footer", label: "Footer: office address", type: "text", bn: "বনশ্রী, ঢাকা, বাংলাদেশ", en: "Banasree, Dhaka, Bangladesh" },
-  { key: "footer_rights", group: "Footer", label: "Footer: copyright line (HTML)", type: "html", bn: "© ২০২৬ Mr. Color বাংলাদেশ। সর্বস্বত্ব সংরক্ষিত। Powered by <a href=\"https://www.facebook.com/ssorefulislam\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: var(--primary); font-weight: 600;\">soreful islam</a>.", en: "© 2026 Mr. Color Bangladesh. All rights reserved. Powered by <a href=\"https://www.facebook.com/ssorefulislam\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: var(--primary); font-weight: 600;\">soreful islam</a>." },
+  { key: "footer_rights", group: "Footer", label: "Footer: copyright line (HTML)", type: "html", bn: "© ২০২৬ Dhaka Paint বাংলাদেশ। সর্বস্বত্ব সংরক্ষিত। Powered by <a href=\"https://www.facebook.com/ssorefulislam\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: var(--primary); font-weight: 600;\">soreful islam</a>.", en: "© 2026 Dhaka Paint Bangladesh. All rights reserved. Powered by <a href=\"https://www.facebook.com/ssorefulislam\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: var(--primary); font-weight: 600;\">soreful islam</a>." },
   { key: "modal_title", group: "Booking Form", label: "Booking form title", type: "text", bn: "ফ্রি সাইট পরিদর্শন ও লেজার পরিমাপের বুকিং", en: "Book Free Site Inspection & Laser Estimate" },
   { key: "modal_subtitle", group: "Booking Form", label: "Booking form subtitle", type: "textarea", bn: "নিচের ফর্মটি পূরণ করুন। আমাদের প্রজেক্ট ম্যানেজার ৩০ মিনিটের মধ্যে ফোন করে আপনার সাইট ভিজিট কনফার্ম করবেন।", en: "Enter your details below. Our supervisor will call within 30 minutes to confirm your preferred visit time." },
-  { key: "brand_name", group: "Brand", label: "Brand name", type: "plain", bn: "Mr. Color", en: "Mr. Color" },
+  { key: "brand_name", group: "Brand", label: "Brand name", type: "plain", bn: "Dhaka Paint", en: "Dhaka Paint" },
   { key: "brand_tagline", group: "Brand", label: "Brand tagline", type: "text", bn: "Painting with Precision", en: "Painting with Precision" },
   { key: "logo", group: "Brand", label: "Logo image", type: "image", bn: "/assets/images/logo.jpg", en: "/assets/images/logo.jpg" },
-  { key: "site_title", group: "Brand", label: "Browser tab title", type: "plain", bn: "Mr. Color | Painting your vision with precision", en: "Mr. Color | Painting your vision with precision" },
+  { key: "site_title", group: "Brand", label: "Browser tab title", type: "plain", bn: "Dhaka Paint | Painting your vision with precision", en: "Dhaka Paint | Painting your vision with precision" },
   { key: "favicon", group: "Brand", label: "Favicon (browser tab icon). Square PNG or ICO, 64×64 or larger. Empty = use the logo", type: "image", bn: "", en: "", sort: 1000 },
   { key: "site_description", group: "Brand", label: "Search description (shown by Google)", type: "plain", bn: "Bangladesh's most trusted professional painting, waterproofing and surface makeover platform.", en: "Bangladesh's most trusted professional painting, waterproofing and surface makeover platform." },
   { key: "hero_image", group: "Hero", label: "Hero image", type: "image", bn: "/assets/images/hero-room.jpg", en: "/assets/images/hero-room.jpg" },
@@ -104,9 +104,9 @@ export const seedContent: (Omit<ContentRow, "sort"> & { sort?: number })[] = [
   { key: "contact_phone", group: "Contact", label: "Phone (dial number)", type: "plain", bn: "+8801620565801", en: "+8801620565801" },
   { key: "contact_phone_display", group: "Contact", label: "Phone (display)", type: "text", bn: "+৮৮০ ১৬২০-৫৬৫৮০১", en: "+880 1620-565801" },
   { key: "contact_whatsapp", group: "Contact", label: "WhatsApp number", type: "plain", bn: "8801620565801", en: "8801620565801" },
-  { key: "contact_email", group: "Contact", label: "Email", type: "plain", bn: "info@mrcolor.com.bd", en: "info@mrcolor.com.bd" },
-  { key: "whatsapp_header_msg", group: "Contact", label: "WhatsApp message (header button)", type: "plain", bn: "Hello Mr. Color! I want a free site visit inspection.", en: "Hello Mr. Color! I want a free site visit inspection." },
-  { key: "whatsapp_float_msg", group: "Contact", label: "WhatsApp message (floating button)", type: "plain", bn: "Hello Mr. Color! I want to get a free quote for my home.", en: "Hello Mr. Color! I want to get a free quote for my home." },
+  { key: "contact_email", group: "Contact", label: "Email", type: "plain", bn: "info@dhakapaint.com.bd", en: "info@dhakapaint.com.bd" },
+  { key: "whatsapp_header_msg", group: "Contact", label: "WhatsApp message (header button)", type: "plain", bn: "Hello Dhaka Paint! I want a free site visit inspection.", en: "Hello Dhaka Paint! I want a free site visit inspection." },
+  { key: "whatsapp_float_msg", group: "Contact", label: "WhatsApp message (floating button)", type: "plain", bn: "Hello Dhaka Paint! I want to get a free quote for my home.", en: "Hello Dhaka Paint! I want to get a free quote for my home." },
   { key: "footer_hours", group: "Footer", label: "Office hours", type: "text", bn: "শনিবার - বৃহস্পতিবার: সকাল ৯টা - রাত ৯টা", en: "Saturday - Thursday: 9 AM - 9 PM" },
   { key: "footer_terms", group: "Footer", label: "Bottom link: Terms", type: "text", bn: "শর্তাবলী", en: "Terms" },
   { key: "footer_warranty", group: "Footer", label: "Bottom link: Warranty", type: "text", bn: "ওয়ারেন্টি পলিসি", en: "Warranty Policy" },
@@ -980,8 +980,8 @@ export const seedCards: Partial<Record<SectionKey, { image?: string | null; data
           "en": "3 BHK Luxury Interior"
         },
         "text": {
-          "bn": "\"মিস্টার কালার মাত্র ৪ দিনে গুলশানে আমার ৩ রুমের ফ্ল্যাট সম্পূর্ণ পেইন্ট করেছে। তাদের সুপারভাইজার সব ফার্নিচার সুন্দরভাবে ঢেকে কাজ করিয়েছেন। কাজের ফিনিশিং চমৎকার এবং ২ বছরের ওয়ারেন্টি বড় নিশ্চিন্ততা!\"",
-          "en": "\"Mr. Color painted my 3-bedroom apartment in Gulshan within just 4 days. The supervisor ensured complete masking of my wooden furniture, and the walls look stunning. The 2-year warranty gives huge peace of mind!\""
+          "bn": "\"Dhaka Paint মাত্র ৪ দিনে গুলশানে আমার ৩ রুমের ফ্ল্যাট সম্পূর্ণ পেইন্ট করেছে। তাদের সুপারভাইজার সব ফার্নিচার সুন্দরভাবে ঢেকে কাজ করিয়েছেন। কাজের ফিনিশিং চমৎকার এবং ২ বছরের ওয়ারেন্টি বড় নিশ্চিন্ততা!\"",
+          "en": "\"Dhaka Paint painted my 3-bedroom apartment in Gulshan within just 4 days. The supervisor ensured complete masking of my wooden furniture, and the walls look stunning. The 2-year warranty gives huge peace of mind!\""
         },
         "rating": 5
       } },
@@ -1003,8 +1003,8 @@ export const seedCards: Partial<Record<SectionKey, { image?: string | null; data
           "en": "Waterproofing & Paint"
         },
         "text": {
-          "bn": "\"আমার বাসার ছাদে ও বেডরুমে বৃষ্টির পানিতে লোনা ধরে ড্যাম্প হয়ে গিয়েছিল। মিস্টার কালারের ওয়াটারপ্রুফিং টিম এসে নিখুঁতভাবে সিলিং করেছে। এখন কোনো লিকেজ নেই, অসাধারণ কাজ!\"",
-          "en": "\"We had severe rainwater seepage and damp patches on our rooftop and master bedroom. Mr. Color's waterproofing team stopped the leak completely. Very courteous and clean work!\""
+          "bn": "\"আমার বাসার ছাদে ও বেডরুমে বৃষ্টির পানিতে লোনা ধরে ড্যাম্প হয়ে গিয়েছিল। Dhaka Paint-এর ওয়াটারপ্রুফিং টিম এসে নিখুঁতভাবে সিলিং করেছে। এখন কোনো লিকেজ নেই, অসাধারণ কাজ!\"",
+          "en": "\"We had severe rainwater seepage and damp patches on our rooftop and master bedroom. Dhaka Paint's waterproofing team stopped the leak completely. Very courteous and clean work!\""
         },
         "rating": 5
       } },
@@ -1026,7 +1026,7 @@ export const seedCards: Partial<Record<SectionKey, { image?: string | null; data
           "en": "Epoxy Flooring & Polish"
         },
         "text": {
-          "bn": "\"ধানমন্ডিতে আমার ডিজাইন স্টুডিওর মেঝের মেটালিক ইপক্সি ফ্লোরিং মিস্টার কালার করেছে। দেখতে আন্তর্জাতিক মানের এবং পরিষ্কার করা খুব সহজ। কোনো দরকষাকষির ঝামেলা নেই, অত্যন্ত পেশাদার।\"",
+          "bn": "\"ধানমন্ডিতে আমার ডিজাইন স্টুডিওর মেঝের মেটালিক ইপক্সি ফ্লোরিং Dhaka Paint করেছে। দেখতে আন্তর্জাতিক মানের এবং পরিষ্কার করা খুব সহজ। কোনো দরকষাকষির ঝামেলা নেই, অত্যন্ত পেশাদার।\"",
           "en": "\"The metallic epoxy floor they did for my design studio in Dhanmondi is breathtaking. All our clients ask who did it. Transparent pricing, no bargaining hassle, true professionals.\""
         },
         "rating": 5
@@ -1080,7 +1080,7 @@ export const seedCards: Partial<Record<SectionKey, { image?: string | null; data
         },
         "a": {
           "bn": "না! আমরা রং, আনুষঙ্গিক ম্যাটেরিয়াল, পুটি, প্রাইমার, লেবার, ও পেইন্ট পরবর্তী বেসিক ক্লিনিংসহ প্যাকেজ প্রাইস দিয়ে থাকি। আপনার সকল প্রয়োজনের সমাধান পাবেন এক জায়গা থেকেই।",
-          "en": "No! Mr. Color provides end-to-end turnkey packages. Our quotation includes genuine Berger/Asian Paints materials, putty, primer, masking films, labor, and post-project cleanup."
+          "en": "No! Dhaka Paint provides end-to-end turnkey packages. Our quotation includes genuine Berger/Asian Paints materials, putty, primer, masking films, labor, and post-project cleanup."
         }
       } },
     { data: {

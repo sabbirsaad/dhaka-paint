@@ -6,7 +6,7 @@ import { T } from "./T";
 
 export function Brand({ small = false, dark = false }: { small?: boolean; dark?: boolean }) {
   const { plain } = useSite();
-  const name = plain("brand_name", "Mr. Color");
+  const name = plain("brand_name", "Dhaka Paint");
   const idx = name.lastIndexOf(" ");
   const first = idx > 0 ? name.slice(0, idx) : name;
   const last = idx > 0 ? name.slice(idx + 1) : "";
@@ -84,7 +84,7 @@ export function Header() {
   const wa = plain("contact_whatsapp", "8801620565801");
   const tel = plain("contact_phone", "+8801620565801");
   const waMsg = encodeURIComponent(
-    t("whatsapp_header_msg", "হ্যালো Mr. Color! আমি একটি ফ্রি সাইট ভিজিট চাই।", "Hello Mr. Color! I want a free site visit inspection.")
+    t("whatsapp_header_msg", "হ্যালো Dhaka Paint! আমি একটি ফ্রি সাইট ভিজিট চাই।", "Hello Dhaka Paint! I want a free site visit inspection.")
   );
   const display = plain("contact_phone_display", "+৮৮০ ১৬২০-৫৬৫৮০১");
 

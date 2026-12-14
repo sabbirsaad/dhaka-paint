@@ -1,4 +1,4 @@
-# Mr. Color — Next.js clone with admin panel
+# Dhaka Paint — Next.js clone with admin panel
 
 A database-driven clone of mrcolorbd.com, built with Next.js 15 (App Router), React 19, and SQLite (better-sqlite3). The site is bilingual (বাংলা / English) and fully responsive.
 

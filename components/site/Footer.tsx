@@ -59,7 +59,7 @@ export function Footer() {
   const { cards, l, t, plain, openBooking } = useSite();
   const wa = plain("contact_whatsapp", "8801620565801");
   const tel = plain("contact_phone", "+8801620565801");
-  const email = plain("contact_email", "info@mrcolor.com.bd");
+  const email = plain("contact_email", "info@dhakapaint.com.bd");
   const quick: [string, string][] = [
     ["#home", "nav_home"],
     ["#calculator", "nav_calculator"],
@@ -168,7 +168,7 @@ export function FloatingActions() {
     return () => window.removeEventListener("scroll", on);
   }, []);
   const wa = plain("contact_whatsapp", "8801620565801");
-  const msg = encodeURIComponent(t("whatsapp_float_msg", "Hello Mr. Color! I want to get a free quote for my home."));
+  const msg = encodeURIComponent(t("whatsapp_float_msg", "Hello Dhaka Paint! I want to get a free quote for my home."));
   return (
     <div className="floating-actions-bar">
       <a href={`https://wa.me/${wa}?text=${msg}`} target="_blank" rel="noopener noreferrer" className="floating-btn floating-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">

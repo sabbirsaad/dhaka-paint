@@ -170,7 +170,7 @@ export function BookingModal() {
     }
 
     // WhatsApp notification, like the original
-    const lines = [`*New Site Inspection Booking - Mr. Color*`];
+    const lines = [`*New Site Inspection Booking - Dhaka Paint*`];
     for (const f of fields) {
       const raw = (vals[f.name] ?? "").trim();
       const shown = f.type === "select" ? f.options?.find((o) => o.value === raw)?.label.en || raw : raw;

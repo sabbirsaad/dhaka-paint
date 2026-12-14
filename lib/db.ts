@@ -133,7 +133,7 @@ export function getPlain(key: string, fallback: string): string {
 
 /** Brand name and logo, resolved the same way the public site resolves them. */
 export function getBrand(): { name: string; logo: string } {
-  return { name: getPlain("brand_name", "Mr. Color"), logo: getPlain("logo", "/assets/images/logo.jpg") };
+  return { name: getPlain("brand_name", "Dhaka Paint"), logo: getPlain("logo", "/assets/images/logo.jpg") };
 }
 
 /** Browser tab icon: the uploaded favicon (Admin → Content → Brand), or the logo when none is set. */

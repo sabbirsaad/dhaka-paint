@@ -123,7 +123,7 @@ export const SECTIONS: SectionSpec[] = [
   {
     key: "features",
     title: "Why Us Features",
-    description: "Feature cards in the Why Mr. Color section.",
+    description: "Feature cards in the Why Dhaka Paint section.",
     hasImage: false,
     titleField: "title",
     fields: [
