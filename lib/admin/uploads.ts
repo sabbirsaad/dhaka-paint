@@ -2,6 +2,8 @@ import "server-only";
 import path from "node:path";
 
 export const UPLOAD_DIR = process.env.UPLOAD_DIR || path.join(process.cwd(), "data", "uploads");
+// Read-only fallback for images copied by `npm run demo:snapshot`.
+export const DEMO_UPLOAD_DIR = path.join(process.cwd(), "demo-data", "uploads");
 export const MAX_UPLOAD_BYTES = 5 * 1024 * 1024;
 
 export const MIME_TO_EXT: Record<string, string> = {

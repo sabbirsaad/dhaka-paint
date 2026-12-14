@@ -11,8 +11,13 @@ declare global {
   var __mrcolorDb: Database.Database | undefined;
 }
 
+// Snapshot made by `npm run demo:snapshot`. A host without a persistent disk (e.g. a Netlify demo)
+// starts each new database from it instead of the built-in seed content.
+const DEMO_SEED_DB = path.join(process.cwd(), "demo-data", "site.db");
+
 function init(): Database.Database {
   fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
+  if (!fs.existsSync(DB_PATH) && fs.existsSync(DEMO_SEED_DB)) fs.copyFileSync(DEMO_SEED_DB, DB_PATH);
   const db = new Database(DB_PATH);
   db.pragma("journal_mode = WAL");
   db.pragma("foreign_keys = ON");

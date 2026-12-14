@@ -42,3 +42,7 @@ Uploaded images go to `data/uploads/` and are served at `/uploads/...`.
 ## Deploying
 
 SQLite needs a persistent disk, so use a VPS, Docker, Railway, Fly.io or Render with a volume, and point `DATABASE_PATH` at it. Serverless hosts like Vercel won't keep the database between requests.
+
+## Netlify demo (no persistent disk)
+
+`npm run demo:snapshot` copies the local database and uploads into `demo-data/` (without form submissions or admin login settings). Commit/upload that folder. On a host where the database file doesn't exist yet, the site starts from this snapshot, and `/uploads/...` falls back to `demo-data/uploads`. On Netlify set `DATABASE_PATH=/tmp/mrcolor.db`, `UPLOAD_DIR=/tmp/uploads`, `NODE_VERSION=22` and the admin env vars. Edits made on the demo are lost whenever Netlify restarts the function. Run the snapshot again after changing content locally, then redeploy.
