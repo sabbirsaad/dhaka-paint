@@ -1,0 +1,2 @@
+/* Global base. Site styles live in app/(site)/site.css, admin styles in app/admin/admin.css */
+html, body { margin: 0; padding: 0; }
